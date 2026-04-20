@@ -1,0 +1,5 @@
+<resources>
+    <string name="title_activity_bluromatic_screen">BluromaticScreen</string>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+</resources>

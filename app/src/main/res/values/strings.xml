@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Blur Worker</string>
+    <string name="blur_title">Select Blur Amount</string>
+    <string name="blur_lv_1">Little Blur</string>
+    <string name="blur_lv_2">Medium Blur</string>
+    <string name="blur_lv_3">Most Blur</string>
+    <string name="start">Start</string>
+    <string name="cancel_work">Cancel Work</string>
+    <string name="see_file">See File</string>
+    <string name="description_image">Image to be blurred</string>
+    <string name="blurring_image">Blurring image</string>
+    <string name="cleaning_up_files">Cleaning up files</string>
+    <string name="saving_image">Saving image</string>
+    <string name="invalid_input_uri">Invalid input uri</string>
+    <string name="writing_to_mediaStore_failed">Writing to MediaStore failed</string>
+    <string name="error_saving_image">Error saving image</string>
+    <string name="error_applying_blur">Error applying blur</string>
+    <string name="error_cleaning_file">Error cleaning file</string>
+</resources>
